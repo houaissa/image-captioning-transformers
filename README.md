@@ -27,6 +27,6 @@ Développer un modèle multimodal capable de générer des descriptions textuell
 - Séquences texte : max 24 tokens
 - Vocabulaire : 13,000 mots
 
-## 🏗️ Architecture Modèle
+## Architecture Modèle
 
 ### Pipeline Complet
